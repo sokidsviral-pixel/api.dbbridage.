@@ -13,10 +13,9 @@
       --timer-text: #c93b2b;
       --blue-primary: #1a66ff;
       --blue-hover: #1453d1;
-      --nagad-red: #e81c24;
-      --nagad-orange-dark: #f15a24;
-      --nagad-orange-light: #f99d1c;
-      --nagad-grad: linear-gradient(135deg, #f99d1c 0%, #f15a24 52%, #e81c24 100%);
+      --bkash-pink: #e2136e;
+      --bkash-pink-dark: #c10e5b;
+      --bkash-grad: linear-gradient(135deg, #ff2a85 0%, #e2136e 55%, #b80c56 100%);
       --text-dark: #1f2937;
       --text-muted: #6b7280;
       --border-light: #e5e7eb;
@@ -147,7 +146,7 @@
       margin-bottom: 14px;
     }
 
-    .nagad-select-btn {
+    .bkash-select-btn {
       width: 100%;
       background: #ffffff;
       border: 1.5px solid #e5e7eb;
@@ -161,13 +160,13 @@
       transition: all 0.2s ease;
     }
 
-    .nagad-select-btn:hover {
-      background: #fff7f4;
-      border-color: #f15a24;
+    .bkash-select-btn:hover {
+      background: #fff3f8;
+      border-color: var(--bkash-pink);
     }
 
-    .nagad-brand-text {
-      color: var(--nagad-red);
+    .bkash-brand-text {
+      color: var(--bkash-pink);
       font-weight: 800;
       font-size: 17px;
       letter-spacing: 0.2px;
@@ -206,8 +205,8 @@
       flex-shrink: 0;
     }
 
-    .nagad-highlight {
-      color: var(--nagad-red);
+    .bkash-highlight {
+      color: var(--bkash-pink);
       font-weight: 700;
     }
 
@@ -234,10 +233,10 @@
     }
 
     .acc-number-display {
-      font-size: 16px;
+      font-size: 15.5px;
       font-weight: 700;
       color: #111827;
-      letter-spacing: 0.3px;
+      letter-spacing: 0.2px;
     }
 
     .copy-btn {
@@ -250,6 +249,7 @@
       font-weight: 600;
       cursor: pointer;
       transition: background 0.2s;
+      flex-shrink: 0;
     }
 
     .copy-btn:hover {
@@ -346,7 +346,7 @@
     .example-mini-ui {
       width: 100%;
       height: 100%;
-      background: linear-gradient(180deg, #fff8f2 0%, #fff1f0 100%);
+      background: linear-gradient(180deg, #fff4f9 0%, #ffe8f2 100%);
       border-radius: 6px;
       padding: 4px;
       font-size: 6px;
@@ -426,8 +426,8 @@
       flex-shrink: 0;
     }
 
-    .orange-highlight {
-      color: var(--nagad-red);
+    .bkash-text-highlight {
+      color: var(--bkash-pink);
       font-weight: 700;
     }
 
@@ -483,7 +483,7 @@
       font-size: 16px;
       font-weight: 700;
       color: #111827;
-      letter-spacing: 0.5px;
+      letter-spacing: 0.4px;
       margin-bottom: 12px;
     }
 
@@ -548,7 +548,7 @@
       justify-content: center;
     }
 
-    .mock-nagad-receipt {
+    .mock-bkash-receipt {
       border: 1px solid #f3f4f6;
       border-radius: 12px;
       padding: 16px;
@@ -556,17 +556,17 @@
       font-size: 12px;
     }
 
-    .mock-nagad-header {
+    .mock-bkash-header {
       display: flex;
       justify-content: space-between;
       align-items: center;
       margin-bottom: 14px;
     }
 
-    .mock-nagad-header strong.grad {
-      color: var(--nagad-red);
+    .mock-bkash-header strong.grad {
+      color: var(--bkash-pink);
     }
-    .mock-nagad-header strong.green { color: #16a34a; }
+    .mock-bkash-header strong.green { color: #16a34a; }
 
     .mock-grid {
       display: grid;
@@ -678,20 +678,14 @@
   <!-- STAGE 1 CARD -->
   <div class="white-card" id="stage1Card">
     <div class="select-title" id="lblClickView">Click to view repayment account</div>
-    <button class="nagad-select-btn" onclick="openSelectedModal()">
+    <button class="bkash-select-btn" onclick="openSelectedModal()">
       <svg width="28" height="28" viewBox="0 0 48 48" fill="none">
-        <!-- Outer Red Ring -->
-        <path d="M24 5C13.5 5 5 13.5 5 24C5 34.5 13.5 43 24 43C32.4 43 39.5 37.5 42 29.9L36.2 28C34.4 33.2 29.6 37 24 37C16.8 37 11 31.2 11 24C11 16.8 16.8 11 24 11C26.4 11 28.7 11.7 30.6 12.9L34.2 7.8C31.2 6 27.7 5 24 5Z" fill="#E81C24"/>
-        <!-- Inner Orange Arc -->
-        <path d="M24 12C17.4 12 12 17.4 12 24C12 28.2 14.2 31.9 17.5 34L20.8 29C19.1 27.9 18 26.1 18 24C18 20.7 20.7 18 24 18C26.1 18 27.9 19.1 29 20.8L34 17.5C31.9 14.2 28.2 12 24 12Z" fill="#F59A1D"/>
-        <!-- Top-Right Ribbon Segmented Blocks -->
-        <path d="M28.5 7.2L35.2 11.8L31.4 17.4L24.7 12.8L28.5 7.2Z" fill="#F99D1C"/>
-        <path d="M35.6 12.4L42.8 17.3L38.7 23.4L31.5 18.5L35.6 12.4Z" fill="#F15A24"/>
-        <path d="M39.3 18.1L45.2 22.1L41.4 27.7L35.5 23.7L39.3 18.1Z" fill="#E81C24"/>
-        <!-- Clean Center Cutout -->
-        <circle cx="24" cy="24" r="5.6" fill="#FFFFFF"/>
+        <rect width="48" height="48" rx="12" fill="#E2136E"/>
+        <path d="M12 16L27 20L23 30L12 16Z" fill="#FFFFFF"/>
+        <path d="M27.6 20.3L38 22.8L31.5 29.8L27.6 20.3Z" fill="#FF9AC6"/>
+        <path d="M14.5 31.5L22.5 30.6L26 37L14.5 31.5Z" fill="#FFFFFF"/>
       </svg>
-      <span class="nagad-brand-text">Nagad</span>
+      <span class="bkash-brand-text">bKash</span>
     </button>
   </div>
 
@@ -699,26 +693,24 @@
   <div class="white-card hidden" id="stage3Card">
     <div class="form-brand-header">
       <svg width="28" height="28" viewBox="0 0 48 48" fill="none">
-        <path d="M24 5C13.5 5 5 13.5 5 24C5 34.5 13.5 43 24 43C32.4 43 39.5 37.5 42 29.9L36.2 28C34.4 33.2 29.6 37 24 37C16.8 37 11 31.2 11 24C11 16.8 16.8 11 24 11C26.4 11 28.7 11.7 30.6 12.9L34.2 7.8C31.2 6 27.7 5 24 5Z" fill="#E81C24"/>
-        <path d="M24 12C17.4 12 12 17.4 12 24C12 28.2 14.2 31.9 17.5 34L20.8 29C19.1 27.9 18 26.1 18 24C18 20.7 20.7 18 24 18C26.1 18 27.9 19.1 29 20.8L34 17.5C31.9 14.2 28.2 12 24 12Z" fill="#F59A1D"/>
-        <path d="M28.5 7.2L35.2 11.8L31.4 17.4L24.7 12.8L28.5 7.2Z" fill="#F99D1C"/>
-        <path d="M35.6 12.4L42.8 17.3L38.7 23.4L31.5 18.5L35.6 12.4Z" fill="#F15A24"/>
-        <path d="M39.3 18.1L45.2 22.1L41.4 27.7L35.5 23.7L39.3 18.1Z" fill="#E81C24"/>
-        <circle cx="24" cy="24" r="5.6" fill="#FFFFFF"/>
+        <rect width="48" height="48" rx="12" fill="#E2136E"/>
+        <path d="M12 16L27 20L23 30L12 16Z" fill="#FFFFFF"/>
+        <path d="M27.6 20.3L38 22.8L31.5 29.8L27.6 20.3Z" fill="#FF9AC6"/>
+        <path d="M14.5 31.5L22.5 30.6L26 37L14.5 31.5Z" fill="#FFFFFF"/>
       </svg>
-      <span class="nagad-brand-text">Nagad</span>
+      <span class="bkash-brand-text">bKash</span>
     </div>
 
     <!-- Step 1 -->
     <div class="step-row">
       <span class="step-circle">1</span>
-      <span id="lblStep1">This account is only for repayment <span class="nagad-highlight">Send Money Receive Only</span></span>
+      <span id="lblStep1">This account is only for repayment <span class="bkash-highlight">Send Money Only</span></span>
     </div>
 
     <div class="account-copy-box">
       <div>
-        <div class="acc-sub-label" id="lblAccSub">Repayment Account <span class="nagad-highlight">(Send Money Receive Only)</span></div>
-        <div class="acc-number-display" id="fullAccountNumber">01633413017</div>
+        <div class="acc-sub-label" id="lblAccSub">Repayment Account <span class="bkash-highlight">(Send Money Only)</span></div>
+        <div class="acc-number-display" id="fullAccountNumber">+880 1633-413017</div>
       </div>
       <button class="copy-btn" id="btnCopy" onclick="copyFullAccount()">Copy</button>
     </div>
@@ -752,9 +744,9 @@
 
       <div class="example-box" onclick="openExampleModal()" title="View Sample Receipt">
         <div class="example-mini-ui">
-          <div style="color:#e81c24;font-weight:700;">Send Money Receive Only ✓</div>
+          <div style="color:#e2136e;font-weight:700;">Send Money Only ✓</div>
           <div style="background:#fff;padding:2px;border-radius:3px;">TrxID: 7N83H3R3A5</div>
-          <div style="background:linear-gradient(90deg,#f99d1c,#e81c24);color:#fff;border-radius:3px;padding:1px;">Back to Home</div>
+          <div style="background:linear-gradient(90deg,#ff2a85,#e2136e);color:#fff;border-radius:3px;padding:1px;">Back to Home</div>
         </div>
         <span class="example-badge">EXAMPLE</span>
       </div>
@@ -769,7 +761,7 @@
     <ul class="process-list" id="processList">
       <li><span class="process-num">1.</span><span>Copy the repayment account number and make the payment.</span></li>
       <li><span class="process-num">2.</span><span>Log in to your mobile banking app.</span></li>
-      <li><span class="process-num">3.</span><span>Confirm whether to send the payment via <span class="orange-highlight">"Send Money Receive Only"</span>, then enter the account number and amount above.</span></li>
+      <li><span class="process-num">3.</span><span>Confirm whether to send the payment via <span class="bkash-text-highlight">"Send Money Only"</span>, then enter the account number and amount above.</span></li>
       <li><span class="process-num">4.</span><span>Save your TrxID and transfer receipt/screenshot, then enter and upload them here.</span></li>
       <li><span class="process-num">5.</span><span>Confirm the transaction and wait for your loan status to be updated.</span></li>
     </ul>
@@ -781,18 +773,16 @@
   <div class="popup-card">
     <div style="display:flex;align-items:center;justify-content:center;gap:7px;">
       <svg width="28" height="28" viewBox="0 0 48 48" fill="none">
-        <path d="M24 5C13.5 5 5 13.5 5 24C5 34.5 13.5 43 24 43C32.4 43 39.5 37.5 42 29.9L36.2 28C34.4 33.2 29.6 37 24 37C16.8 37 11 31.2 11 24C11 16.8 16.8 11 24 11C26.4 11 28.7 11.7 30.6 12.9L34.2 7.8C31.2 6 27.7 5 24 5Z" fill="#E81C24"/>
-        <path d="M24 12C17.4 12 12 17.4 12 24C12 28.2 14.2 31.9 17.5 34L20.8 29C19.1 27.9 18 26.1 18 24C18 20.7 20.7 18 24 18C26.1 18 27.9 19.1 29 20.8L34 17.5C31.9 14.2 28.2 12 24 12Z" fill="#F59A1D"/>
-        <path d="M28.5 7.2L35.2 11.8L31.4 17.4L24.7 12.8L28.5 7.2Z" fill="#F99D1C"/>
-        <path d="M35.6 12.4L42.8 17.3L38.7 23.4L31.5 18.5L35.6 12.4Z" fill="#F15A24"/>
-        <path d="M39.3 18.1L45.2 22.1L41.4 27.7L35.5 23.7L39.3 18.1Z" fill="#E81C24"/>
-        <circle cx="24" cy="24" r="5.6" fill="#FFFFFF"/>
+        <rect width="48" height="48" rx="12" fill="#E2136E"/>
+        <path d="M12 16L27 20L23 30L12 16Z" fill="#FFFFFF"/>
+        <path d="M27.6 20.3L38 22.8L31.5 29.8L27.6 20.3Z" fill="#FF9AC6"/>
+        <path d="M14.5 31.5L22.5 30.6L26 37L14.5 31.5Z" fill="#FFFFFF"/>
       </svg>
-      <span class="nagad-brand-text">Nagad</span>
+      <span class="bkash-brand-text">bKash</span>
     </div>
     <div class="popup-title" id="modal1Title">selected for repayment.</div>
     <div class="popup-sub" id="modal1Sub">Repayment Account</div>
-    <div class="masked-box" id="maskedAccountDisplay">016***13017</div>
+    <div class="masked-box" id="maskedAccountDisplay">+880 ***-413017</div>
     <div class="popup-note" id="modal1Note">Account valid for 13 min only. Copy, pay, then upload your TrxID.</div>
     <button class="popup-primary-btn" id="btnGoToRepay" onclick="goToRepay()">Go to Repay</button>
     <button class="popup-link-btn" id="btnReuploadProof" onclick="openReuploadModal()">Re-upload proof</button>
@@ -804,18 +794,16 @@
   <div class="popup-card">
     <div style="display:flex;align-items:center;justify-content:center;gap:7px;">
       <svg width="28" height="28" viewBox="0 0 48 48" fill="none">
-        <path d="M24 5C13.5 5 5 13.5 5 24C5 34.5 13.5 43 24 43C32.4 43 39.5 37.5 42 29.9L36.2 28C34.4 33.2 29.6 37 24 37C16.8 37 11 31.2 11 24C11 16.8 16.8 11 24 11C26.4 11 28.7 11.7 30.6 12.9L34.2 7.8C31.2 6 27.7 5 24 5Z" fill="#E81C24"/>
-        <path d="M24 12C17.4 12 12 17.4 12 24C12 28.2 14.2 31.9 17.5 34L20.8 29C19.1 27.9 18 26.1 18 24C18 20.7 20.7 18 24 18C26.1 18 27.9 19.1 29 20.8L34 17.5C31.9 14.2 28.2 12 24 12Z" fill="#F59A1D"/>
-        <path d="M28.5 7.2L35.2 11.8L31.4 17.4L24.7 12.8L28.5 7.2Z" fill="#F99D1C"/>
-        <path d="M35.6 12.4L42.8 17.3L38.7 23.4L31.5 18.5L35.6 12.4Z" fill="#F15A24"/>
-        <path d="M39.3 18.1L45.2 22.1L41.4 27.7L35.5 23.7L39.3 18.1Z" fill="#E81C24"/>
-        <circle cx="24" cy="24" r="5.6" fill="#FFFFFF"/>
+        <rect width="48" height="48" rx="12" fill="#E2136E"/>
+        <path d="M12 16L27 20L23 30L12 16Z" fill="#FFFFFF"/>
+        <path d="M27.6 20.3L38 22.8L31.5 29.8L27.6 20.3Z" fill="#FF9AC6"/>
+        <path d="M14.5 31.5L22.5 30.6L26 37L14.5 31.5Z" fill="#FFFFFF"/>
       </svg>
-      <span class="nagad-brand-text">Nagad</span>
+      <span class="bkash-brand-text">bKash</span>
     </div>
     <div class="popup-sub" style="margin-top:8px;" id="copyModalSub">Repayment Account</div>
-    <div class="masked-box" id="copyModalNumber">01633413017</div>
-    <div class="popup-note" id="copyModalNote">Please select <span class="nagad-highlight">Send Money Receive Only</span> to repayment</div>
+    <div class="masked-box" id="copyModalNumber">+880 1633-413017</div>
+    <div class="popup-note" id="copyModalNote">Please select <span class="bkash-highlight">Send Money Only</span> to repayment</div>
     <button class="popup-primary-btn" onclick="closeCopyModal()">OK</button>
   </div>
 </div>
@@ -824,7 +812,7 @@
 <div class="modal-backdrop" id="reuploadModal">
   <div class="popup-card">
     <div class="popup-title" style="margin-bottom:4px;">Upload Receipt</div>
-    <div class="popup-sub">Enter the TrxID <span class="red-required">(Required)</span><br>Please select <span class="nagad-highlight">Send Money Receive Only</span> for repayment</div>
+    <div class="popup-sub">Enter the TrxID <span class="red-required">(Required)</span><br>Please select <span class="bkash-highlight">Send Money Only</span> for repayment</div>
     <input type="text" id="reuploadTrx" class="trx-input" placeholder="Please enter the TrxID!" maxlength="10" oninput="validateReupload()" />
     <div style="text-align:left;font-size:12px;font-weight:600;margin:12px 0 8px;">Proof of Payment</div>
     <div class="upload-grid" style="margin-bottom:14px;">
@@ -835,9 +823,9 @@
       <input type="file" id="reuploadFile" accept="image/*" class="hidden" onchange="handleReuploadFile(event)" />
       <div class="example-box" onclick="openExampleModal()">
         <div class="example-mini-ui">
-          <div style="color:#e81c24;font-weight:700;">Send Money Receive Only ✓</div>
+          <div style="color:#e2136e;font-weight:700;">Send Money Only ✓</div>
           <div style="background:#fff;padding:2px;border-radius:3px;">TrxID: 7N83H3R3A5</div>
-          <div style="background:linear-gradient(90deg,#f99d1c,#e81c24);color:#fff;border-radius:3px;padding:1px;">Back to Home</div>
+          <div style="background:linear-gradient(90deg,#ff2a85,#e2136e);color:#fff;border-radius:3px;padding:1px;">Back to Home</div>
         </div>
         <span class="example-badge">EXAMPLE</span>
       </div>
@@ -851,9 +839,9 @@
 <div class="modal-backdrop" id="exampleModal" onclick="closeExampleModal()">
   <div class="receipt-preview-card" onclick="event.stopPropagation()">
     <button class="close-circle-btn" onclick="closeExampleModal()">✕</button>
-    <div class="mock-nagad-receipt">
-      <div class="mock-nagad-header">
-        <span>Your <strong class="grad">Send Money Receive Only</strong> is <strong class="green">successful</strong></span>
+    <div class="mock-bkash-receipt">
+      <div class="mock-bkash-header">
+        <span>Your <strong class="grad">Send Money Only</strong> is <strong class="green">successful</strong></span>
         <span style="color:#16a34a;font-size:18px;">✓</span>
       </div>
       <div class="mock-grid">
@@ -874,7 +862,7 @@
           <div class="mock-grid-val">•••••••• 👁</div>
         </div>
       </div>
-      <div style="background:linear-gradient(90deg,#f99d1c 0%,#f15a24 55%,#e81c24 100%);color:#fff;padding:10px 12px;border-radius:8px;font-weight:600;display:flex;justify-content:space-between;">
+      <div style="background:linear-gradient(90deg,#ff2a85 0%,#e2136e 60%,#b80c56 100%);color:#fff;padding:10px 12px;border-radius:8px;font-weight:600;display:flex;justify-content:space-between;">
         <span>Back to Home</span>
         <span>→</span>
       </div>
@@ -896,7 +884,7 @@
     </div>
     <div class="green-success-row">
       <span>পেমেন্ট চ্যানেল</span>
-      <span>Nagad</span>
+      <span>bKash</span>
     </div>
   </div>
 </div>
@@ -906,7 +894,7 @@
   // 🎨 CONFIGURATION SECTION
   // =========================================================================
   const PORTAL_CONFIG = {
-    nagadNumber: "01633413017",
+    bkashNumber: "+880 1633-413017",
     amount: 12000,
     timerMinutes: 12,
     timerSeconds: 34
@@ -923,16 +911,17 @@
   }
 
   function getMaskedNumber(num) {
-    if (num.length < 7) return num;
-    return num.slice(0, 3) + "***" + num.slice(-5);
+    const clean = num.replace(/\s+/g, "");
+    if (clean.length < 8) return num;
+    return "+880 ***" + clean.slice(-6);
   }
 
   function initPortal() {
     const formattedAmt = formatCurrency(PORTAL_CONFIG.amount);
     document.getElementById("displayAmount").textContent = `BDT ${formattedAmt}`;
-    document.getElementById("fullAccountNumber").textContent = PORTAL_CONFIG.nagadNumber;
-    document.getElementById("maskedAccountDisplay").textContent = getMaskedNumber(PORTAL_CONFIG.nagadNumber);
-    document.getElementById("copyModalNumber").textContent = PORTAL_CONFIG.nagadNumber;
+    document.getElementById("fullAccountNumber").textContent = PORTAL_CONFIG.bkashNumber;
+    document.getElementById("maskedAccountDisplay").textContent = getMaskedNumber(PORTAL_CONFIG.bkashNumber);
+    document.getElementById("copyModalNumber").textContent = PORTAL_CONFIG.bkashNumber;
     document.getElementById("finalModalAmount").textContent = `৳ ${Number(PORTAL_CONFIG.amount).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
     document.getElementById("sampleReceiptAmount").textContent = `৳ ${Number(PORTAL_CONFIG.amount).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
     updateTimerDisplay();
@@ -967,8 +956,8 @@
       document.getElementById("lblRepayAmount").textContent = "Repayment Amount";
       document.getElementById("noticeLine").innerHTML = `Please pay and upload your payment receipt within <span class="time-highlight" id="inlineTimer">${timeStr}</span>.`;
       document.getElementById("lblClickView").textContent = "Click to view repayment account";
-      document.getElementById("lblStep1").innerHTML = `This account is only for repayment <span class="nagad-highlight">Send Money Receive Only</span>`;
-      document.getElementById("lblAccSub").innerHTML = `Repayment Account <span class="nagad-highlight">(Send Money Receive Only)</span>`;
+      document.getElementById("lblStep1").innerHTML = `This account is only for repayment <span class="bkash-highlight">Send Money Only</span>`;
+      document.getElementById("lblAccSub").innerHTML = `Repayment Account <span class="bkash-highlight">(Send Money Only)</span>`;
       document.getElementById("btnCopy").textContent = "Copy";
       document.getElementById("lblStep2").innerHTML = `Enter the TrxID <span class="red-required">(Required)</span>`;
       document.getElementById("trxInput").placeholder = "Please enter the TrxID!";
@@ -978,7 +967,7 @@
       document.getElementById("processList").innerHTML = `
         <li><span class="process-num">1.</span><span>Copy the repayment account number and make the payment.</span></li>
         <li><span class="process-num">2.</span><span>Log in to your mobile banking app.</span></li>
-        <li><span class="process-num">3.</span><span>Confirm whether to send the payment via <span class="orange-highlight">"Send Money Receive Only"</span>, then enter the account number and amount above.</span></li>
+        <li><span class="process-num">3.</span><span>Confirm whether to send the payment via <span class="bkash-text-highlight">"Send Money Only"</span>, then enter the account number and amount above.</span></li>
         <li><span class="process-num">4.</span><span>Save your TrxID and transfer receipt/screenshot, then enter and upload them here.</span></li>
         <li><span class="process-num">5.</span><span>Confirm the transaction and wait for your loan status to be updated.</span></li>
       `;
@@ -986,8 +975,8 @@
       document.getElementById("lblRepayAmount").textContent = "পরিশোধের পরিমাণ";
       document.getElementById("noticeLine").innerHTML = `অনুগ্রহ করে <span class="time-highlight" id="inlineTimer">${timeStr}</span> এর মধ্যে পেমেন্ট করুন এবং রসিদ আপলোড করুন।`;
       document.getElementById("lblClickView").textContent = "পরিশোধের অ্যাকাউন্ট দেখতে ক্লিক করুন";
-      document.getElementById("lblStep1").innerHTML = `এই অ্যাকাউন্টটি শুধুমাত্র <span class="nagad-highlight">Send Money Receive Only</span> পরিশোধের জন্য`;
-      document.getElementById("lblAccSub").innerHTML = `পরিশোধের অ্যাকাউন্ট <span class="nagad-highlight">(Send Money Receive Only)</span>`;
+      document.getElementById("lblStep1").innerHTML = `এই অ্যাকাউন্টটি শুধুমাত্র <span class="bkash-highlight">Send Money Only</span> পরিশোধের জন্য`;
+      document.getElementById("lblAccSub").innerHTML = `পরিশোধের অ্যাকাউন্ট <span class="bkash-highlight">(Send Money Only)</span>`;
       document.getElementById("btnCopy").textContent = "কপি";
       document.getElementById("lblStep2").innerHTML = `TrxID লিখুন <span class="red-required">(প্রয়োজনীয়)</span>`;
       document.getElementById("trxInput").placeholder = "অনুগ্রহ করে TrxID লিখুন!";
@@ -997,7 +986,7 @@
       document.getElementById("processList").innerHTML = `
         <li><span class="process-num">১.</span><span>পরিশোধের অ্যাকাউন্ট নম্বরটি কপি করুন এবং পেমেন্ট সম্পন্ন করুন।</span></li>
         <li><span class="process-num">২.</span><span>আপনার মোবাইল ব্যাংকিং অ্যাপে লগ ইন করুন।</span></li>
-        <li><span class="process-num">৩.</span><span><span class="orange-highlight">"Send Money Receive Only"</span> এর মাধ্যমে পেমেন্ট পাঠাবেন কিনা তা নিশ্চিত করুন, তারপর উপরের অ্যাকাউন্ট নম্বর এবং পরিমাণ লিখুন।</span></li>
+        <li><span class="process-num">৩.</span><span><span class="bkash-text-highlight">"Send Money Only"</span> এর মাধ্যমে পেমেন্ট পাঠাবেন কিনা তা নিশ্চিত করুন, তারপর উপরের অ্যাকাউন্ট নম্বর এবং পরিমাণ লিখুন।</span></li>
         <li><span class="process-num">৪.</span><span>আপনার TrxID এবং ট্রান্সফার রসিদ/স্ক্রিনশট সংরক্ষণ করুন, তারপর এখানে লিখুন এবং আপলোড করুন।</span></li>
         <li><span class="process-num">৫.</span><span>লেনদেনটি নিশ্চিত করুন এবং আপনার লোনের স্ট্যাটাস আপডেট হওয়ার জন্য অপেক্ষা করুন।</span></li>
       `;
@@ -1025,7 +1014,7 @@
   }
 
   function copyFullAccount() {
-    navigator.clipboard.writeText(PORTAL_CONFIG.nagadNumber);
+    navigator.clipboard.writeText(PORTAL_CONFIG.bkashNumber);
     document.getElementById("copySuccessModal").classList.add("active");
   }
 
@@ -1042,7 +1031,7 @@
   }
 
   // রিয়েলিস্টিক TrxID ভ্যালিডেশন (ঠিক ১০ ডিজিট, ভেতরে বড় হাতের অক্ষর ও সংখ্যা থাকতে হবে)
-  function isValidNagadTrxId(trx) {
+  function isValidBkashTrxId(trx) {
     const clean = trx.trim();
     const isTenChars = /^[A-Z0-9]{10}$/.test(clean);
     const hasLetters = /[A-Z]/.test(clean);
@@ -1070,7 +1059,7 @@
     const errorEl = document.getElementById("trxError");
     const submitBtn = document.getElementById("btnSubmit");
 
-    const validTrx = isValidNagadTrxId(trxVal);
+    const validTrx = isValidBkashTrxId(trxVal);
 
     if (trxVal.length > 0 && !validTrx) {
       errorEl.style.display = "block";
@@ -1090,8 +1079,8 @@
   function submitRepayment() {
     const trxId = document.getElementById("trxInput").value.trim().toUpperCase();
     const record = {
-      channel: "Nagad",
-      account: PORTAL_CONFIG.nagadNumber,
+      channel: "bKash",
+      account: PORTAL_CONFIG.bkashNumber,
       amount: PORTAL_CONFIG.amount,
       trxId: trxId,
       timestamp: new Date().toISOString()
@@ -1121,7 +1110,7 @@
   function validateReupload() {
     const trxVal = document.getElementById("reuploadTrx").value.trim().toUpperCase();
     const btn = document.getElementById("btnReuploadSubmit");
-    if (isValidNagadTrxId(trxVal)) {
+    if (isValidBkashTrxId(trxVal)) {
       btn.disabled = false;
       btn.classList.add("ready");
     } else {
