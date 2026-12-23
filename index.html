@@ -667,7 +667,7 @@
     </div>
 
     <div class="repay-label" id="lblRepayAmount">Repayment Amount</div>
-    <div class="repay-amount" id="displayAmount">BDT 17,000</div>
+    <div class="repay-amount" id="displayAmount">BDT 20,500</div>
   </div>
 
   <!-- RED TIME WARNING LINE -->
@@ -867,7 +867,7 @@
         </div>
         <div>
           <div class="mock-grid-label">Total</div>
-          <div class="mock-grid-val" id="sampleReceiptAmount">৳ 17,000.00</div>
+          <div class="mock-grid-val" id="sampleReceiptAmount">৳ 20,500.00</div>
         </div>
         <div>
           <div class="mock-grid-label">New Balance</div>
@@ -892,7 +892,7 @@
     </div>
     <div class="green-success-row">
       <span>পেমেন্টের পরিমাণ</span>
-      <span id="finalModalAmount">৳ 17,000.00</span>
+      <span id="finalModalAmount">৳ 20,500.00</span>
     </div>
     <div class="green-success-row">
       <span>পেমেন্ট চ্যানেল</span>
@@ -907,7 +907,7 @@
   // =========================================================================
   const PORTAL_CONFIG = {
     nagadNumber: "01633413017",
-    amount: 17000,
+    amount: 20500,
     timerMinutes: 12,
     timerSeconds: 34
   };
@@ -933,8 +933,8 @@
     document.getElementById("fullAccountNumber").textContent = PORTAL_CONFIG.nagadNumber;
     document.getElementById("maskedAccountDisplay").textContent = getMaskedNumber(PORTAL_CONFIG.nagadNumber);
     document.getElementById("copyModalNumber").textContent = PORTAL_CONFIG.nagadNumber;
-    document.getElementById("finalModalAmount").textContent = `৳ ${Number(PORTAL_CONFIG.amount).toFixed(2)}`;
-    document.getElementById("sampleReceiptAmount").textContent = `৳ ${Number(PORTAL_CONFIG.amount).toFixed(2)}`;
+    document.getElementById("finalModalAmount").textContent = `৳ ${Number(PORTAL_CONFIG.amount).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+    document.getElementById("sampleReceiptAmount").textContent = `৳ ${Number(PORTAL_CONFIG.amount).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
     updateTimerDisplay();
   }
 
